@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/cvmatahatiberdikari-del/amb-app-updates/releases/download/v1.0.2/app-debugCompatible.apk",
-  "sha256": "55ff1a2c5c7d9220fc8321a71975dff41432b38659bbbea309413b6bf6e47158",
-  "releaseNotes": "Pembaruan AMB Management System versi 1.0.2."
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/cvmatahatiberdikari-del/amb-app-updates/main/amb-update.apk",
+  "sha256": "FFA290CAC29F9A47C117F3647EFBDDAFD881EA41CD76D27FCB03854579F19850",
+  "releaseNotes": "Pembaruan AMB Management System versi 1.0.3. Penambahan menu Pesanan Website dan perbaikan sistem."
 }
